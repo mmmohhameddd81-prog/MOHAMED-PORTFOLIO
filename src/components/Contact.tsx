@@ -1,23 +1,36 @@
 import Magnetic from "./Magnetic";
 import Reveal from "./Reveal";
-import { ArrowUpRight, Github, Instagram, Linkedin } from "./icons";
+import { ArrowUpRight, Facebook, Github, Linkedin, WhatsApp } from "./icons";
 import { useLanguage } from "../i18n/LanguageContext";
+
+/** Edit the contact/social destinations here. */
+const SOCIAL_URLS = {
+  github: "https://github.com/mmmohhameddd81-prog",
+  linkedin: "https://www.linkedin.com/in/mohamed-adel-153147332/",
+  facebook: "https://www.facebook.com/share/1HW4cdjX7K/?mibextid=wwXIfr",
+  whatsapp: "https://wa.me/201554672640",
+} as const;
 
 const socials = [
   {
     label: "GitHub",
-    href: "https://github.com/mmmohhameddd81-prog",
+    href: SOCIAL_URLS.github,
     icon: Github,
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/mohamed-adel-153147332/",
+    href: SOCIAL_URLS.linkedin,
     icon: Linkedin,
   },
   {
-    label: "Instagram",
-    href: "https://www.instagram.com/_mohamed_adel_zaki/",
-    icon: Instagram,
+    label: "Facebook",
+    href: SOCIAL_URLS.facebook,
+    icon: Facebook,
+  },
+  {
+    label: "WhatsApp",
+    href: SOCIAL_URLS.whatsapp,
+    icon: WhatsApp,
   },
 ];
 

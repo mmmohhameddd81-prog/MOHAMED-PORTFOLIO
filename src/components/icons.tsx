@@ -55,6 +55,20 @@ export const Instagram = (props: IconProps) => (
   </svg>
 );
 
+export const Facebook = (props: IconProps) => (
+  <svg {...base} {...props}>
+    <rect x="3" y="3" width="18" height="18" rx="5" />
+    <path d="M14.5 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.8.2-1.4 1.4-1.4h1.6V4.8c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2h-2.5v2.9h2.5V21" />
+  </svg>
+);
+
+export const WhatsApp = (props: IconProps) => (
+  <svg {...base} {...props}>
+    <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.3A8.5 8.5 0 1 1 20.5 11.7Z" />
+    <path d="M8.8 7.6c.2-.4.4-.4.7-.4h.6c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.6.7c-.2.2-.2.4-.1.6.5.9 1.3 1.7 2.2 2.2.2.1.4.1.6-.1l.7-.7c.2-.2.4-.2.6-.1l1.9.8c.4.2.4.4.4.7v.6c0 .7-.6 1.5-1.3 1.7-.4.1-1 .2-2.8-.6-2.1-.9-3.9-2.7-4.8-4.8-.8-1.8-.7-2.4-.6-2.8.1-.6.3-1 .6-1.3Z" />
+  </svg>
+);
+
 export const Mail = (props: IconProps) => (
   <svg {...base} {...props}>
     <rect x="3" y="5" width="18" height="14" rx="2" />
